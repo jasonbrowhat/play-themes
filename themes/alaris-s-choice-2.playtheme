@@ -1,0 +1,35 @@
+{
+ "playtheme": 1,
+ "name": "alaris's Choice",
+ "by": "alaris",
+ "color": "Classic",
+ "looks": {
+  "full": "Classic",
+  "poster": "Classic",
+  "details": "Classic",
+  "search": "Classic",
+  "live": "2014",
+  "gameFull": "pure",
+  "gamePoster": "pop",
+  "gameDetails": "pop"
+ },
+ "bar": {
+  "where": "bottom",
+  "home": true,
+  "movies": true,
+  "shows": true,
+  "live": true,
+  "pictures": false,
+  "music": false,
+  "games": true,
+  "editor": true
+ },
+ "music": {
+  "browse": "ambient",
+  "settings": "chill"
+ },
+ "intro": "play",
+ "gameIntro": "shuffle",
+ "skip": 10,
+ "fast": 2.0
+}

@@ -1,0 +1,30 @@
+blank_issues_enabled: false
+
+name: Send a theme
+description: Share a play! theme with everyone. It shows up in Themes online once it's been looked at.
+title: "Theme: "
+labels: ["theme"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Theme name
+    validations:
+      required: true
+  - type: input
+    id: by
+    attributes:
+      label: Made by
+      description: You, or leave it empty
+  - type: textarea
+    id: about
+    attributes:
+      label: About it
+      description: A line or two about how it looks
+  - type: textarea
+    id: file
+    attributes:
+      label: The theme file
+      description: Drag the .playtheme.txt file that play! put in your Downloads folder into this box
+    validations:
+      required: true
